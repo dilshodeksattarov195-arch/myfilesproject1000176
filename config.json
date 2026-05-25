@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifyvarse",
+        "uuid": 1347984,
+        "checksum": "4026u"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
